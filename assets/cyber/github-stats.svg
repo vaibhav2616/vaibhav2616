@@ -68,7 +68,7 @@
     <g transform="translate(870, 0)">
       <rect width="250" height="28" rx="14" fill="#060A13" stroke="#1B324F" stroke-width="1"/>
       <circle class="pulse-dot" cx="18" cy="14" r="4.5" fill="#00E5FF"/>
-      <text class="gs-badge" x="32" y="18">SYSTEM ONLINE | 2024-2026</text>
+      <text id="gs-timeframe" class="gs-badge" x="32" y="18">SYSTEM ONLINE | 2024-2026</text>
     </g>
   </g>
 
@@ -86,10 +86,10 @@
     <text class="gs-label" x="42" y="27">PUBLIC COMMITS</text>
     
     <!-- Value -->
-    <text class="gs-val" x="20" y="74">2,438</text>
+    <text id="gs-commits-val" class="gs-val" x="20" y="74">2,621</text>
     
     <!-- Subtitle -->
-    <text class="gs-desc" x="20" y="105">282 Active Days (86%)</text>
+    <text id="gs-commits-sub" class="gs-desc" x="20" y="105">307 Active Days (84%)</text>
   </g>
 
   <!-- Tile 2: Stars -->
@@ -102,7 +102,7 @@
     <text class="gs-label" x="42" y="27">TOTAL STARS</text>
     
     <!-- Value -->
-    <text class="gs-val" x="20" y="74" fill="#FF2D7A">12</text>
+    <text id="gs-stars-val" class="gs-val" x="20" y="74" fill="#FF2D7A">0</text>
     
     <!-- Subtitle -->
     <text class="gs-desc" x="20" y="105">Across open-source repos</text>
@@ -118,7 +118,7 @@
     <text class="gs-label" x="42" y="27">PRS MERGED</text>
     
     <!-- Value -->
-    <text class="gs-val" x="20" y="74">18</text>
+    <text id="gs-prs-val" class="gs-val" x="20" y="74">0</text>
     
     <!-- Subtitle -->
     <text class="gs-desc" x="20" y="105">Production code reviews</text>
@@ -134,7 +134,7 @@
     <text class="gs-label" x="42" y="27">REPOSITORIES</text>
     
     <!-- Value -->
-    <text class="gs-val" x="20" y="74">35+</text>
+    <text id="gs-repos-val" class="gs-val" x="20" y="74">33</text>
     
     <!-- Subtitle -->
     <text class="gs-desc" x="20" y="105">Distributed &amp; Systems</text>
@@ -144,10 +144,10 @@
   <g transform="translate(40, 232)">
     <rect width="1120" height="32" rx="8" fill="#060A13" stroke="#15273F" stroke-width="1"/>
     
-    <text class="gs-strip" x="24" y="21">LONGEST STREAK: <tspan class="gs-strip-val">62 DAYS</tspan></text>
+    <text class="gs-strip" x="24" y="21">LONGEST STREAK: <tspan id="gs-streak-val" class="gs-strip-val">70 DAYS</tspan></text>
     <circle cx="230" cy="16" r="2.5" fill="#00E5FF"/>
     
-    <text class="gs-strip" x="254" y="21">BUSIEST DAY: <tspan class="gs-strip-val">48 COMMITS</tspan></text>
+    <text class="gs-strip" x="254" y="21">BUSIEST DAY: <tspan id="gs-busiest-val" class="gs-strip-val">48 COMMITS</tspan></text>
     <circle cx="460" cy="16" r="2.5" fill="#00E5FF"/>
     
     <text class="gs-strip" x="484" y="21">PRIMARY STACK: <tspan class="gs-strip-val">PYTHON (FASTAPI) | SQL | C/C++ | DOCKER</tspan></text>

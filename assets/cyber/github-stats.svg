@@ -86,7 +86,7 @@
     <text class="gs-label" x="42" y="27">PUBLIC COMMITS</text>
     
     <!-- Value -->
-    <text id="gs-commits-val" class="gs-val" x="20" y="74">2,622</text>
+    <text id="gs-commits-val" class="gs-val" x="20" y="74">2,628</text>
     
     <!-- Subtitle -->
     <text id="gs-commits-sub" class="gs-desc" x="20" y="105">307 Active Days (84%)</text>
@@ -134,7 +134,7 @@
     <text class="gs-label" x="42" y="27">REPOSITORIES</text>
     
     <!-- Value -->
-    <text id="gs-repos-val" class="gs-val" x="20" y="74">33</text>
+    <text id="gs-repos-val" class="gs-val" x="20" y="74">39</text>
     
     <!-- Subtitle -->
     <text class="gs-desc" x="20" y="105">Distributed &amp; Systems</text>

@@ -89,7 +89,7 @@
     <text id="gs-commits-val" class="gs-val" x="20" y="74">2,628</text>
     
     <!-- Subtitle -->
-    <text id="gs-commits-sub" class="gs-desc" x="20" y="105">307 Active Days (84%)</text>
+    <text id="gs-commits-sub" class="gs-desc" x="20" y="105">307 Active Days (83%)</text>
   </g>
 
   <!-- Tile 2: Stars -->

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" width="1200" height="430" role="img" aria-labelledby="ach-title ach-desc">
   <title id="ach-title">Recognition &amp; Milestones</title>
-  <desc id="ach-desc">Patent Filed with Indian Patent Office for Saarthi AR/VR Platform. GATE 2026 Computer Science. CGPA 8.30 in B.Tech Information Technology at KIET. 2,628 GitHub contributions. 500+ DSA problems solved. 1,000+ production orders automated at OrganicSabziwala.</desc>
+  <desc id="ach-desc">Patent Filed with Indian Patent Office for Saarthi AR/VR Platform. GATE 2026 Computer Science. CGPA 8.30 in B.Tech Information Technology at KIET. 2,634 GitHub contributions. 500+ DSA problems solved. 1,000+ production orders automated at OrganicSabziwala.</desc>
 
   <defs>
     <linearGradient id="ach-bg" x1="0" y1="0" x2="0" y2="1">
@@ -114,7 +114,7 @@
     <g transform="translate(266 300)">
       <circle cx="0" cy="0" r="3.5" fill="#00e5ff"/>
       <text class="ach-mono" y="34" font-size="11" letter-spacing="2" fill="#4d9fff">CONTRIBUTIONS</text>
-      <text id="ach-commits-val" class="ach-serif" y="78" font-size="40" font-weight="300" fill="#f2f5ff">2,628</text>
+      <text id="ach-commits-val" class="ach-serif" y="78" font-size="40" font-weight="300" fill="#f2f5ff">2,634</text>
       <text y="102">commits &amp; pull requests</text>
     </g>
     <g transform="translate(496 300)">

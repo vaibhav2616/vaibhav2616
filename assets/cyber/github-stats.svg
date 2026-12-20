@@ -89,7 +89,7 @@
     <text id="gs-commits-val" class="gs-val" x="20" y="74">2,635</text>
     
     <!-- Subtitle -->
-    <text id="gs-commits-sub" class="gs-desc" x="20" y="105">309 Active Days (83%)</text>
+    <text id="gs-commits-sub" class="gs-desc" x="20" y="105">309 Active Days (85%)</text>
   </g>
 
   <!-- Tile 2: Stars -->
@@ -144,7 +144,7 @@
   <g transform="translate(40, 232)">
     <rect width="1120" height="32" rx="8" fill="#060A13" stroke="#15273F" stroke-width="1"/>
     
-    <text class="gs-strip" x="24" y="21">LONGEST STREAK: <tspan id="gs-streak-val" class="gs-strip-val">70 DAYS</tspan></text>
+    <text class="gs-strip" x="24" y="21">LONGEST STREAK: <tspan id="gs-streak-val" class="gs-strip-val">69 DAYS</tspan></text>
     <circle cx="230" cy="16" r="2.5" fill="#00E5FF"/>
     
     <text class="gs-strip" x="254" y="21">BUSIEST DAY: <tspan id="gs-busiest-val" class="gs-strip-val">48 COMMITS</tspan></text>

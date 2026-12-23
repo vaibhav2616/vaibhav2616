@@ -60,4 +60,4 @@
 <a href="https://github.com/vaibhav2616">
   <img src="assets/cyber/footer-signature-v2.svg" width="100%" alt="Vaibhav — Building systems that fail safely and scale silently.">
 </a>
-<!-- telemetry-sync: 2026-12-22|2654|309|69|48|0|0|40 -->
+<!-- telemetry-sync: 2026-12-23|2654|309|69|48|0|0|40 -->

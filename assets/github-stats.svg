@@ -86,10 +86,10 @@
     <text class="gs-label" x="42" y="27">PUBLIC COMMITS</text>
     
     <!-- Value -->
-    <text id="gs-commits-val" class="gs-val" x="20" y="74">2,636</text>
+    <text id="gs-commits-val" class="gs-val" x="20" y="74">2,663</text>
     
     <!-- Subtitle -->
-    <text id="gs-commits-sub" class="gs-desc" x="20" y="105">303 Active Days (83%)</text>
+    <text id="gs-commits-sub" class="gs-desc" x="20" y="105">314 Active Days (86%)</text>
   </g>
 
   <!-- Tile 2: Stars -->
@@ -102,7 +102,7 @@
     <text class="gs-label" x="42" y="27">TOTAL STARS</text>
     
     <!-- Value -->
-    <text id="gs-stars-val" class="gs-val" x="20" y="74">0</text>
+    <text id="gs-stars-val" class="gs-val" x="20" y="74">1</text>
     
     <!-- Subtitle -->
     <text class="gs-desc" x="20" y="105">Across open-source repos</text>
@@ -134,7 +134,7 @@
     <text class="gs-label" x="42" y="27">REPOSITORIES</text>
     
     <!-- Value -->
-    <text id="gs-repos-val" class="gs-val" x="20" y="74">42</text>
+    <text id="gs-repos-val" class="gs-val" x="20" y="74">43</text>
     
     <!-- Subtitle -->
     <text class="gs-desc" x="20" y="105">Distributed &amp; Systems</text>

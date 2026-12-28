@@ -252,11 +252,6 @@
     <rect x=".5" y=".5" width="1199" height="479" rx="19.5" fill="none" stroke="#4d9fff" stroke-opacity=".18"/>
   </g>
 
-  <g class="ug-chevrons" opacity="0.9">
-    <path d="M1092 29l9 0 -7 18h-9Z" fill="#ff354f"/>
-    <path d="M1104 29l9 0 -7 18h-9Z" fill="#ff354f"/>
-    <path d="M1116 29l9 0 -7 18h-9Z" fill="#ff354f"/>
-  </g>
 
       <!-- Crimson Tech Brackets on Portrait -->
       <path d="M790 120 H805 V135" fill="none" stroke="#FF2D7A" stroke-width="2.2" stroke-linecap="round"/>

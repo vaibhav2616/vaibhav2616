@@ -101,11 +101,6 @@
     <text class="ce-mono" x="22" y="130" font-size="11" fill="#00e5ff">Shell Scripting, OS Internals &amp; POSIX</text>
   </g></g>
 
-  <g class="ug-chevrons" opacity="0.9">
-    <path d="M1090 28l9 0 -7 18h-9Z" fill="#ff354f"/>
-    <path d="M1102 28l9 0 -7 18h-9Z" fill="#ff354f"/>
-    <path d="M1114 28l9 0 -7 18h-9Z" fill="#ff354f"/>
-  </g>
 
   <path d="M40 38 H55 V53" fill="none" stroke="#FF2D7A" stroke-width="2"/>
   <path d="M1160 38 H1145 V53" fill="none" stroke="#FF2D7A" stroke-width="2"/>

@@ -35,9 +35,4 @@
     <animate attributeName="opacity" values="0;1;0" keyTimes="0;.15;1" dur="6s" begin="2.3s" repeatCount="indefinite"/>
   </circle>
 
-  <g class="ug-chevrons" opacity="0.9">
-    <path d="M1090 24l9 0 -7 18h-9Z" fill="#ff354f"/>
-    <path d="M1102 24l9 0 -7 18h-9Z" fill="#ff354f"/>
-    <path d="M1114 24l9 0 -7 18h-9Z" fill="#ff354f"/>
-  </g>
 </svg>

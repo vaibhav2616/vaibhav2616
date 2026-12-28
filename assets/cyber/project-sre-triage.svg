@@ -109,11 +109,6 @@
     <rect class="p1-trace" style="animation-delay:-0.5s" x=".5" y=".5" width="1199" height="369" rx="17.5" fill="none" stroke="url(#p1-trace)" stroke-width="1.6" stroke-linecap="round"/>
   </g>
 
-  <g class="ug-chevrons" opacity="0.9">
-    <path d="M1090 28l9 0 -7 18h-9Z" fill="#ff354f"/>
-    <path d="M1102 28l9 0 -7 18h-9Z" fill="#ff354f"/>
-    <path d="M1114 28l9 0 -7 18h-9Z" fill="#ff354f"/>
-  </g>
 
   <path d="M50 40 H65 V55" fill="none" stroke="#FF2D7A" stroke-width="2"/>
   <path d="M1150 40 H1135 V55" fill="none" stroke="#FF2D7A" stroke-width="2"/>

@@ -78,11 +78,6 @@
     <text class="sig-mono" x="600" y="206" text-anchor="middle" font-size="11" letter-spacing="3" fill="#8e9db9">ENGINEERING RESILIENCE · DISTRIBUTED ARCHITECTURE</text>
   </g>
 
-  <g class="ug-chevrons" opacity="0.9">
-    <path d="M1090 28l9 0 -7 18h-9Z" fill="#ff354f"/>
-    <path d="M1102 28l9 0 -7 18h-9Z" fill="#ff354f"/>
-    <path d="M1114 28l9 0 -7 18h-9Z" fill="#ff354f"/>
-  </g>
 
     <circle cx="320" cy="230" r="1.6" fill="#FF2D7A"><animate attributeName="cy" values="232;50" dur="5.8s" begin="1.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.95;0" dur="5.8s" begin="1.2s" repeatCount="indefinite"/></circle>
     <circle cx="600" cy="230" r="1.8" fill="#FF2D7A"><animate attributeName="cy" values="232;40" dur="6.4s" begin="0.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.95;0" dur="6.4s" begin="0.5s" repeatCount="indefinite"/></circle>

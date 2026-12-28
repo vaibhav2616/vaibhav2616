@@ -156,11 +156,6 @@
     <text class="gs-strip" x="944" y="21">SYSTEM TELEMETRY: <tspan class="gs-strip-val">ONLINE</tspan></text>
   </g>
 
-  <g class="ug-chevrons" opacity="0.9">
-    <path d="M810 24l9 0 -7 18h-9Z" fill="#ff354f"/>
-    <path d="M822 24l9 0 -7 18h-9Z" fill="#ff354f"/>
-    <path d="M834 24l9 0 -7 18h-9Z" fill="#ff354f"/>
-  </g>
 
   <path d="M40 26 H55 V41" fill="none" stroke="#FF2D7A" stroke-width="2"/>
   <path d="M1160 26 H1145 V41" fill="none" stroke="#FF2D7A" stroke-width="2"/>

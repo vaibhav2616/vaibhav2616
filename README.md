@@ -6,7 +6,7 @@
   <a href="https://www.linkedin.com/in/vaibhav-rastogi-26asvr/"><img src="https://img.shields.io/badge/LinkedIn-vaibhav--rastogi-247BFF?style=for-the-badge&amp;labelColor=070B16&amp;logoColor=F2F5FF&amp;logo=linkedin" alt="LinkedIn profile"></a>
   <a href="https://github.com/vaibhav2616"><img src="https://img.shields.io/badge/GitHub-vaibhav2616-247BFF?style=for-the-badge&amp;labelColor=070B16&amp;logoColor=F2F5FF&amp;logo=github" alt="GitHub profile"></a>
   <a href="https://leetcode.com/u/vaibhav123i/"><img src="https://img.shields.io/badge/LeetCode-vaibhav123i-247BFF?style=for-the-badge&amp;labelColor=070B16&amp;logoColor=F2F5FF&amp;logo=leetcode" alt="LeetCode profile"></a>
-  <a href="https://techvaibhav.me/"><img src="https://img.shields.io/badge/LeetCode-vaibhav123i-247BFF?style=for-the-badge&amp;labelColor=070B16&amp;logoColor=F2F5FF&amp;logo=leetcode" alt="Portfolio"></a>
+  <a href="https://techvaibhav.me/"><img src="https://img.shields.io/badge/Portfolio-techvaibhav.me-247BFF?style=for-the-badge&amp;labelColor=070B16&amp;logoColor=F2F5FF&amp;logo=googleearth" alt="Portfolio"></a>
   <a href="mailto:rastogiv215@gmail.com"><img src="https://img.shields.io/badge/Email-rastogiv215@gmail.com-247BFF?style=for-the-badge&amp;labelColor=070B16&amp;logoColor=F2F5FF&amp;logo=gmail" alt="Email"></a>
 </p>
 
